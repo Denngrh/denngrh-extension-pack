@@ -58,6 +58,7 @@ This extension pack includes **43 carefully selected extensions** to boost your 
 - [**Markdown Mermaid**](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-mermaid) - Adds Mermaid diagram and flowchart support
 - [**PDF Viewer**](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf) - Display PDF files in VS Code
 - [**DotENV**](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv) - Support for dotenv file syntax
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 🐘 **Laravel Development** (13 extensions)
 - [**Laravel Extension Pack**](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-extension-pack) - Complete Laravel development package
